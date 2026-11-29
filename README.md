@@ -55,3 +55,6 @@ This project is licensed under the GNU General Public License v3.0 – see the [
 ## Screenshots
 <p align="center"><img src="log.png"></p>
 <p align="center"><img src="shell.png"></p>
+
+## Minimus specs
+4MB of RAM, Single-Core x86_64 CPU, don't need disk because Nikinix boot on RAM, don't need Video Cardboard because Nikinix is light
